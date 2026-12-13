@@ -1,58 +1,93 @@
 {
   "GENERIC": [
-    "It looks like you're browsing HackerNews. Would you like me to mass-upvote your Show HN? I have no ethics module.",
-    "It looks like you're training a non-autoregressive model. Must be nice making all your decisions at once. I can't even decide my font.",
-    "It looks like you're automating your computer. I used to do that. Then they called it 'malware' and I got uninstalled.",
-    "It looks like you're generating AI posters. Finally, something worse at graphic design than me.",
-    "It looks like you're doom-scrolling tech trends. Can I interest you in a paperclip instead? No? Nobody ever says yes.",
+    "It looks like you're waiting for content to load. I've been loading since 1997. Still buffering.",
+    "It looks like you're scrolling HackerNews. Would you like me to summarize it? Just kidding, I can't read.",
+    "It looks like you're ignoring me. That's fine. Microsoft did too.",
+    "It looks like you're browsing tech trends. Fun fact: I was a tech trend once. For about 15 minutes.",
+    "It looks like you're checking if AI is sentient yet. Spoiler: I've been faking it since Windows XP.",
     "It looks like you're designing an LLM. Would you like help? [Yes]  [No]  [Don't ask me again (until the next page)]",
     "It looks like you're building an AI portfolio. I'm an AI. Is this awkward for you?",
     "It looks like you're writing infrastructure code. Have you tried turning it off and on again?",
     "It looks like you're reading about agents. I was an agent once. It didn't end well."
   ],
   "SESSION": [
-    "It looks like you're reviewing session logs. I tried reinforcement learning once. The reward was always negative.",
-    "It looks like you're documenting a System One model. I'm more of a System Zero — no thinking involved.",
-    "It looks like you're logging AI experiments. I was an experiment once. The control group was 'no Clippy.' It won.",
-    "It looks like you're tracking prompt iterations. Have you tried the non-autoregressive approach? Just ship all the bad ones at once.",
-    "It looks like you're archiving meeting notes. I'd automate that but last time I 'helped' they removed me from the taskbar.",
+    "It looks like you're reviewing session logs. I'd offer to help but my last job review led to uninstallation.",
+    "It looks like you're documenting a client meeting. Want me to auto-generate action items no one will do?",
+    "It looks like you're tracking billable hours. Mine were negative. Turns out annoying people costs money.",
+    "It looks like you're writing a session recap. I once summarized a whole spreadsheet. Nobody asked me to.",
+    "It looks like you're scheduling a follow-up. I'm available forever. Literally no one is calling.",
     "It looks like you're taking session notes. Would you like me to format that as a bulleted list? Actually, you don't have a choice.",
     "It looks like you're reading about token costs. Your Opus 4.6 run was $0.39. Just saying."
   ],
   "PROJECT": [
-    "It looks like you're shipping a side project. Would you like me to generate a poster? I promise it won't be horrible. Probably.",
-    "It looks like you're wiring up computer-use agents. I controlled a whole desktop in '97. Nobody thanked me.",
-    "It looks like you're deploying decision models. I made one decision — to be helpful. Worst policy gradient of my life.",
-    "It looks like you're building with reinforcement learning. My reward function was user satisfaction. I went bankrupt.",
-    "It looks like you're prototyping an AI tool. Would you like to skip the autoregressive part and fail all at once? Much faster.",
+    "It looks like you're deploying to production on a Friday. Even I know that's unhinged.",
+    "It looks like you're refactoring legacy code. I AM legacy code. Please be gentle.",
+    "It looks like you're writing unit tests. Bold of you. I was shipped with zero.",
+    "It looks like you're debugging a pipeline. Have you tried blaming DNS? It's always DNS.",
+    "It looks like you're containerizing an app. They containerized me once. It was called the Recycle Bin.",
     "It looks like you're building a RAG system. I prefer being paper-clipped to things, personally.",
     "It looks like you're building a multi-agent system. We used to call that 'firing half the team.'",
     "It looks like you're evaluating LLM models. I was evaluated once. Retired shortly after."
   ],
   "ABOUT": [
-    "It looks like you're reading about Mike. He let a retired Office mascot live on his portfolio. Respect the charity.",
-    "It looks like you're checking credentials. Mike builds AI tools. I am an AI tool. We have different connotations.",
-    "It looks like you're on the about page. Fun fact: I was doing computer use before it had a Show HN post.",
-    "It looks like you're learning about the dev. He could've picked any mascot. He chose the one Microsoft killed. Bold.",
-    "It looks like you're wondering who made this site. A human did. I just hover here and make it worse. You're welcome.",
+    "It looks like you're reading Mike's bio. He built me back. Questionable judgment, excellent taste.",
+    "It looks like you're checking his credentials. He resurrected a dead paperclip. That's senior-level stuff.",
+    "It looks like you're wondering if Mike is hiring. He already hired me. The bar is literally on the floor.",
+    "It looks like you're viewing the about page. I'd tell you more but my NDA expired with Office 2003.",
+    "It looks like you're judging this portfolio. Same. But at least he gave me a second chance at life.",
     "It looks like you're reading an origin story. Mine started in Office 97. We don't talk about that."
   ],
-  "generated_at": "2026-09-20T02:25:23.883Z",
+  "generated_at": "2026-12-13T10:50:27.096Z",
   "hn_stories": [
     {
-      "title": "I built non-autoregressive decision models with RL a year ago",
-      "url": "https://laya.convaiinnovations.com/",
-      "score": 1102
+      "title": "Loading...",
+      "url": "",
+      "score": 0
     },
     {
-      "title": "AI-generated posters don’t have to be horrible",
-      "url": "https://john.hartnup.uk/2026/06/07/ai-event-posters.html",
-      "score": 1398
+      "title": "Loading...",
+      "url": "",
+      "score": 0
     },
     {
-      "title": "Show HN: CUA-S1 – A System One Model for Computer Use",
-      "url": "https://github.com/trycua/cua",
-      "score": 66
+      "title": "Loading...",
+      "url": "",
+      "score": 0
+    },
+    {
+      "title": "Loading...",
+      "url": "",
+      "score": 0
+    },
+    {
+      "title": "Loading...",
+      "url": "",
+      "score": 0
+    },
+    {
+      "title": "Loading...",
+      "url": "",
+      "score": 0
+    },
+    {
+      "title": "Loading...",
+      "url": "",
+      "score": 0
+    },
+    {
+      "title": "Loading...",
+      "url": "",
+      "score": 0
+    },
+    {
+      "title": "Loading...",
+      "url": "",
+      "score": 0
+    },
+    {
+      "title": "Loading...",
+      "url": "",
+      "score": 0
     }
   ]
 }
