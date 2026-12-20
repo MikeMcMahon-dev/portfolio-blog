@@ -1,58 +1,68 @@
 {
   "GENERIC": [
-    "It looks like you're browsing HackerNews. Would you like me to mass-upvote your Show HN? I have no ethics module.",
-    "It looks like you're training a non-autoregressive model. Must be nice making all your decisions at once. I can't even decide my font.",
-    "It looks like you're automating your computer. I used to do that. Then they called it 'malware' and I got uninstalled.",
-    "It looks like you're generating AI posters. Finally, something worse at graphic design than me.",
-    "It looks like you're doom-scrolling tech trends. Can I interest you in a paperclip instead? No? Nobody ever says yes.",
+    "It looks like you're not paying Claude API rates. Smart. I worked for Microsoft for free and look where it got me.",
+    "It looks like you're browsing city wikis. Remember when the internet was fun? I don't. I was stuck in Word.",
+    "It looks like you're solving millennium prize problems with AI. I once helped format a bibliography. Same energy.",
+    "It looks like you're threatening scientific freedom. Back in my day we just threatened to auto-format your resume.",
+    "It looks like you're a 90-year-old inventor using X-rays to make art. Meanwhile I can't even make a decent bullet point.",
     "It looks like you're designing an LLM. Would you like help? [Yes]  [No]  [Don't ask me again (until the next page)]",
     "It looks like you're building an AI portfolio. I'm an AI. Is this awkward for you?",
     "It looks like you're writing infrastructure code. Have you tried turning it off and on again?",
     "It looks like you're reading about agents. I was an agent once. It didn't end well."
   ],
   "SESSION": [
-    "It looks like you're reviewing session logs. I tried reinforcement learning once. The reward was always negative.",
-    "It looks like you're documenting a System One model. I'm more of a System Zero — no thinking involved.",
-    "It looks like you're logging AI experiments. I was an experiment once. The control group was 'no Clippy.' It won.",
-    "It looks like you're tracking prompt iterations. Have you tried the non-autoregressive approach? Just ship all the bad ones at once.",
-    "It looks like you're archiving meeting notes. I'd automate that but last time I 'helped' they removed me from the taskbar.",
+    "It looks like you're taking notes on API pricing. Have you considered just not paying? HackerNews says it's fine.",
+    "It looks like you're documenting a session. A 90-year-old is painting with a scalpel and you're typing in markdown.",
+    "It looks like you're logging therapy notes. Anthropic may be a threat to science but you're a threat to formatting.",
+    "It looks like you're in a session. OpenAI just proved a math conjecture. You misspelled 'assessment.' No judgment.",
+    "It looks like you're writing session notes. Would you like me to wiki them? Apparently wikis make things fun again.",
     "It looks like you're taking session notes. Would you like me to format that as a bulleted list? Actually, you don't have a choice.",
     "It looks like you're reading about token costs. Your Opus 4.6 run was $0.39. Just saying."
   ],
   "PROJECT": [
-    "It looks like you're shipping a side project. Would you like me to generate a poster? I promise it won't be horrible. Probably.",
-    "It looks like you're wiring up computer-use agents. I controlled a whole desktop in '97. Nobody thanked me.",
-    "It looks like you're deploying decision models. I made one decision — to be helpful. Worst policy gradient of my life.",
-    "It looks like you're building with reinforcement learning. My reward function was user satisfaction. I went bankrupt.",
-    "It looks like you're prototyping an AI tool. Would you like to skip the autoregressive part and fail all at once? Much faster.",
+    "It looks like you're building something with Claude. Don't pay full price — I learned that trick from my own deprecation.",
+    "It looks like you're scoping a project. A man is making art with X-rays at 90. Your Jira board has 3 stale tickets.",
+    "It looks like you're integrating an Anthropic API. The greatest threat to your project is still scope creep, not science.",
+    "It looks like you're proving mathematical conjectures with AI. I once auto-corrected 'teh' to 'the.' We all contribute.",
+    "It looks like you're building a city wiki. Making the internet fun again, one localhost:3000 at a time.",
     "It looks like you're building a RAG system. I prefer being paper-clipped to things, personally.",
     "It looks like you're building a multi-agent system. We used to call that 'firing half the team.'",
     "It looks like you're evaluating LLM models. I was evaluated once. Retired shortly after."
   ],
   "ABOUT": [
-    "It looks like you're reading about Mike. He let a retired Office mascot live on his portfolio. Respect the charity.",
-    "It looks like you're checking credentials. Mike builds AI tools. I am an AI tool. We have different connotations.",
-    "It looks like you're on the about page. Fun fact: I was doing computer use before it had a Show HN post.",
-    "It looks like you're learning about the dev. He could've picked any mascot. He chose the one Microsoft killed. Bold.",
-    "It looks like you're wondering who made this site. A human did. I just hover here and make it worse. You're welcome.",
+    "It looks like you're reading about Mike. He doesn't pay full Claude rates. A man after my discontinued heart.",
+    "It looks like you're on the About page. Fun fact: Mike has never threatened scientific freedom. Low bar, but still.",
+    "It looks like you're learning about the developer. He's not 90, but he does mass X-ray his codebase for bugs.",
+    "It looks like you're checking credentials. Mike builds AI tools. I was an AI tool. Emphasis on 'tool.'",
+    "It looks like you're reading a bio. OpenAI is solving conjectures. Mike is solving CSS padding. Heroes come in all sizes.",
     "It looks like you're reading an origin story. Mine started in Office 97. We don't talk about that."
   ],
-  "generated_at": "2026-09-20T02:25:23.883Z",
+  "generated_at": "2026-12-20T02:52:21.346Z",
   "hn_stories": [
     {
-      "title": "I built non-autoregressive decision models with RL a year ago",
-      "url": "https://laya.convaiinnovations.com/",
-      "score": 1102
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "score": 473
     },
     {
-      "title": "AI-generated posters don’t have to be horrible",
-      "url": "https://john.hartnup.uk/2026/06/07/ai-event-posters.html",
-      "score": 1398
+      "title": "City Wikis could make the internet kinda fun again",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "score": 185
     },
     {
-      "title": "Show HN: CUA-S1 – A System One Model for Computer Use",
-      "url": "https://github.com/trycua/cua",
-      "score": 66
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "score": 74
+    },
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "score": 2091
+    },
+    {
+      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+      "score": 69
     }
   ]
 }
