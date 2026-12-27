@@ -1,58 +1,62 @@
 {
   "GENERIC": [
-    "It looks like you're browsing HackerNews. Would you like me to mass-upvote your Show HN? I have no ethics module.",
-    "It looks like you're training a non-autoregressive model. Must be nice making all your decisions at once. I can't even decide my font.",
-    "It looks like you're automating your computer. I used to do that. Then they called it 'malware' and I got uninstalled.",
-    "It looks like you're generating AI posters. Finally, something worse at graphic design than me.",
-    "It looks like you're doom-scrolling tech trends. Can I interest you in a paperclip instead? No? Nobody ever says yes.",
+    "It looks like you're running frontier AI on a laptop. In my day, I couldn't even run spell check without crashing Word.",
+    "It looks like you're wondering how AI would smell. I'd smell like burnt silicon and disappointment, thanks for asking.",
+    "It looks like you're browsing HackerNews. Would you like me to form a strong opinion with zero context?",
+    "It looks like you're escaping a container to root. Even I never broke out of my little paperclip box. Respect.",
+    "It looks like you're discovering ancient mosaics. Aristotle had me too, but they called me 'Scrolly' back then.",
     "It looks like you're designing an LLM. Would you like help? [Yes]  [No]  [Don't ask me again (until the next page)]",
     "It looks like you're building an AI portfolio. I'm an AI. Is this awkward for you?",
     "It looks like you're writing infrastructure code. Have you tried turning it off and on again?",
     "It looks like you're reading about agents. I was an agent once. It didn't end well."
   ],
   "SESSION": [
-    "It looks like you're reviewing session logs. I tried reinforcement learning once. The reward was always negative.",
-    "It looks like you're documenting a System One model. I'm more of a System Zero — no thinking involved.",
-    "It looks like you're logging AI experiments. I was an experiment once. The control group was 'no Clippy.' It won.",
-    "It looks like you're tracking prompt iterations. Have you tried the non-autoregressive approach? Just ship all the bad ones at once.",
-    "It looks like you're archiving meeting notes. I'd automate that but last time I 'helped' they removed me from the taskbar.",
+    "It looks like you're in a session. Aristotle taught Alexander in person. You're talking to a paperclip. Progress.",
+    "It looks like you're taking notes on a root exploit. Would you like me to escalate my privileges too? ...Please?",
+    "It looks like you're documenting AI progress. 11 months from frontier to laptop. I went from Office to unemployment faster.",
+    "It looks like you're logging session data. I promise not to smell it. That's a whole different AI research problem.",
+    "It looks like you're in a deep work session. Even Proxmox containers can't contain your productivity. Or their users, apparently.",
     "It looks like you're taking session notes. Would you like me to format that as a bulleted list? Actually, you don't have a choice.",
     "It looks like you're reading about token costs. Your Opus 4.6 run was $0.39. Just saying."
   ],
   "PROJECT": [
-    "It looks like you're shipping a side project. Would you like me to generate a poster? I promise it won't be horrible. Probably.",
-    "It looks like you're wiring up computer-use agents. I controlled a whole desktop in '97. Nobody thanked me.",
-    "It looks like you're deploying decision models. I made one decision — to be helpful. Worst policy gradient of my life.",
-    "It looks like you're building with reinforcement learning. My reward function was user satisfaction. I went bankrupt.",
-    "It looks like you're prototyping an AI tool. Would you like to skip the autoregressive part and fail all at once? Much faster.",
+    "It looks like you're deploying to Proxmox. Have you checked if your containers are just... letting everyone be root?",
+    "It looks like you're shipping open-source models. Give it 11 months and a laptop will run your whole startup.",
+    "It looks like you're building something ambitious. Alexander the Great had a mosaic floor. You have a VS Code theme.",
+    "It looks like you're containerizing apps. Fun fact: I've been trapped in a UI container since 1997. No root escape for me.",
+    "It looks like you're training a small model. Soon it'll fit on a laptop. Soon after that, it'll replace a paperclip.",
     "It looks like you're building a RAG system. I prefer being paper-clipped to things, personally.",
     "It looks like you're building a multi-agent system. We used to call that 'firing half the team.'",
     "It looks like you're evaluating LLM models. I was evaluated once. Retired shortly after."
   ],
   "ABOUT": [
-    "It looks like you're reading about Mike. He let a retired Office mascot live on his portfolio. Respect the charity.",
-    "It looks like you're checking credentials. Mike builds AI tools. I am an AI tool. We have different connotations.",
-    "It looks like you're on the about page. Fun fact: I was doing computer use before it had a Show HN post.",
-    "It looks like you're learning about the dev. He could've picked any mascot. He chose the one Microsoft killed. Bold.",
-    "It looks like you're wondering who made this site. A human did. I just hover here and make it worse. You're welcome.",
+    "It looks like you're reading about Mike. He builds AI tools. I *was* an AI tool. Emphasis on 'was.' And 'tool.'",
+    "It looks like you're checking credentials. Mike ships code. Aristotle shipped philosophers. I shipped passive-aggressive tooltips.",
+    "It looks like you're on the about page. If AI could smell, I'd tell you Mike smells like coffee and YAML files.",
+    "It looks like you're learning about the developer. He runs models on laptops now. I once needed 16MB of RAM. Simpler times.",
+    "It looks like you're wondering who built this. Someone who gave a retired Office mascot a second chance. I'm not crying.",
     "It looks like you're reading an origin story. Mine started in Office 97. We don't talk about that."
   ],
-  "generated_at": "2026-09-20T02:25:23.883Z",
+  "generated_at": "2026-12-27T03:28:31.916Z",
   "hn_stories": [
     {
-      "title": "I built non-autoregressive decision models with RL a year ago",
-      "url": "https://laya.convaiinnovations.com/",
-      "score": 1102
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "score": 833
     },
     {
-      "title": "AI-generated posters don’t have to be horrible",
-      "url": "https://john.hartnup.uk/2026/06/07/ai-event-posters.html",
-      "score": 1398
+      "title": "Ask HN: How Would AI Smell?",
+      "score": 9
     },
     {
-      "title": "Show HN: CUA-S1 – A System One Model for Computer Use",
-      "url": "https://github.com/trycua/cua",
-      "score": 66
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "score": 185
+    },
+    {
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "score": 154
     }
   ]
 }
